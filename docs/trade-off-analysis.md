@@ -225,11 +225,11 @@ quadrantChart
     quadrant-2 Powerful but foreign
     quadrant-3 Low value
     quadrant-4 Pythonic but limited
-    Faust+KSQL (chosen): [0.80, 0.85]
+    Faust and KSQL chosen: [0.80, 0.85]
     Faust only: [0.90, 0.50]
     KSQL only: [0.20, 0.90]
     Kafka Streams: [0.10, 0.90]
-    Spark Structured Streaming: [0.15, 0.95]
+    Spark Streaming: [0.15, 0.95]
 ```
 
 #### Weighted Scoring Matrix
@@ -334,11 +334,11 @@ quadrantChart
     quadrant-2 Powerful but complex
     quadrant-3 Avoid
     quadrant-4 Simple but blocking
-    Tornado (chosen): [0.70, 0.80]
+    Tornado chosen: [0.70, 0.80]
     aiohttp: [0.55, 0.90]
     FastAPI: [0.50, 0.90]
     Flask sync: [0.90, 0.20]
-    Consumer+Redis: [0.30, 0.90]
+    Consumer Redis: [0.30, 0.90]
 ```
 
 #### Trade-off Narrative

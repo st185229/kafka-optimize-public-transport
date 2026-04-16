@@ -247,7 +247,7 @@ classDiagram
         +num_partitions: int
         +num_replicas: int
         +avroProducer: AvroProducer
-        +existing_topics: Set  $
+        +existing_topics: Set
         +create_topic()
         +produce(topic, key, value)
         +close()

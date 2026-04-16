@@ -335,9 +335,9 @@ classDiagram
 
 | Topic | Producer | Consumer(s) | Format | Partitions |
 |-------|----------|-------------|--------|------------|
-| `org.chicago.cta.station.arrivals.t001` | Station (AvroProducer) | Tornado server | Avro | 2 |
-| `com.cta.stations.turnstile.entry` | Turnstile (AvroProducer) | KSQL | Avro | 5 |
-| `org.chicago.cta.weather.v1` | Weather (REST Proxy) | Tornado server | Avro | 1 |
+| `org.chicago.cta.station.arrivals.t001` | Station (AvroProducer) | Tornado server | Avro | 10 |
+| `com.cta.stations.turnstile.entry` | Turnstile (AvroProducer) | KSQL | Avro | 10 |
+| `org.chicago.cta.weather.v1` | Weather (REST Proxy) | Tornado server | Avro | 10 |
 | `com.cta.stations.data.rawt001.stations` | Kafka Connect JDBC | Faust | JSON (Connect) | 1 |
 | `org.chicago.cta.stations.table.v1t001` | Faust | Tornado server | JSON | 1 |
 | `TURNSTILE_SUMMARY` | KSQL | Tornado server | JSON | — |

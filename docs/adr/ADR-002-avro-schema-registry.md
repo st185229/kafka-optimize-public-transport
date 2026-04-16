@@ -20,10 +20,16 @@ change in a producer silently breaks downstream consumers.  The system needs:
 
 ## Decision
 
-Apache Avro is used as the serialisation format for all first-party topics.  Confluent Schema
-Registry (port 8081) acts as the central schema store.  All producers use `AvroProducer`
-and all consumers use `AvroConsumer` from `confluent-kafka-python`.
+Apache Avro is the default serialisation format for first-party Kafka topics, with Confluent
+Schema Registry (port 8081) acting as the central schema store.  Python producers that use the
+shared producer base class publish Avro-encoded messages via `AvroProducer`, and consumers use
+Avro deserialisation for those Avro-backed topics via `AvroConsumer` from
+`confluent-kafka-python`.
 
+There are explicit exceptions to that default path.  Weather data is produced via the REST Proxy
+(`producers/models/weather.py`) rather than through `AvroProducer`.  The dashboard also consumes
+some JSON topics with `is_avro=False` in `consumers/server.py`, including the stations table and
+the `TURNSTILE_SUMMARY` topic.
 Schema files are stored as JSON alongside the producer models:
 
 ```
